@@ -113,18 +113,18 @@
       "city": "Гурьевск",
       "status": "svg",
       "path": "assets/gurevsk/index.svg",
-      "referenceMunicipality": "Флаг · Гурьевск",
-      "note": "",
+      "referenceMunicipality": "Флаг Гурьевского муниципального округа",
+      "note": "Основное изображение относится к муниципальному образованию. В alternative.svg сохранён прежний вариант из статьи о городе.",
       "reference": {
-        "fileTitle": "Flag_of_Gurievsk_(Kemerovo_oblast).png",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gurievsk_(Kemerovo_oblast).png",
+        "fileTitle": "Flag_of_Gurievsk_rayon_(Kemerovo_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gurievsk_rayon_(Kemerovo_oblast).png",
         "mediaType": "image/png"
       },
       "source": {
-        "fileTitle": "Flag_of_Gurievsk_(Kemerovo_oblast).png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Flag_of_Gurievsk_(Kemerovo_oblast).png",
-        "originalSha256": "0863d1ab8ebe3486accf465efdac7eefde30207cfd5b5edd9b35288789d8443f",
-        "localSha256": "f8b61c39338d2bc7882193bbea8987d96129ccf4c4b124559e76f698c3bfc892",
+        "fileTitle": "Flag_of_Gurievsk_rayon_(Kemerovo_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_Gurievsk_rayon_(Kemerovo_oblast).png",
+        "originalSha256": "1ed404af1cd98867d1b545f0f2a97954fed892fcbbffb32882d54f2b71819980",
+        "localSha256": "ea5c2f7ec56da69073822706a8b808965e2d9c199381b5b581691e0dca4f76e4",
         "transformations": [
           "ImageGen reference",
           "PNG",
@@ -139,8 +139,31 @@
         "https://www.vexillographia.ru/russia/subjects/kemerovo.htm"
       ],
       "files": {
-        "imagegen.png": "a860b3143978c80bd7f1f7b15cba9d2e097edff990b6de6d2d37a31f07153d13",
-        "index.svg": "f8b61c39338d2bc7882193bbea8987d96129ccf4c4b124559e76f698c3bfc892"
+        "alternative.imagegen.png": "a860b3143978c80bd7f1f7b15cba9d2e097edff990b6de6d2d37a31f07153d13",
+        "alternative.svg": "f8b61c39338d2bc7882193bbea8987d96129ccf4c4b124559e76f698c3bfc892",
+        "imagegen.png": "cda32708385e9a6da69a6d80c57aa24a8562be60664c2c3308bf07f7750493a4",
+        "index.svg": "ea5c2f7ec56da69073822706a8b808965e2d9c199381b5b581691e0dca4f76e4"
+      },
+      "alternative": {
+        "reference": {
+          "fileTitle": "Flag_of_Gurievsk_(Kemerovo_oblast).png",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gurievsk_(Kemerovo_oblast).png",
+          "mediaType": "image/png"
+        },
+        "source": {
+          "fileTitle": "Flag_of_Gurievsk_(Kemerovo_oblast).png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Flag_of_Gurievsk_(Kemerovo_oblast).png",
+          "originalSha256": "0863d1ab8ebe3486accf465efdac7eefde30207cfd5b5edd9b35288789d8443f",
+          "localSha256": "f8b61c39338d2bc7882193bbea8987d96129ccf4c4b124559e76f698c3bfc892",
+          "transformations": [
+            "ImageGen reference",
+            "PNG",
+            "Potrace Bézier paths",
+            "SVGO multipass"
+          ]
+        },
+        "path": "assets/gurevsk/alternative.svg",
+        "label": "Флаг · Гурьевск"
       }
     },
     "kaltan": {
