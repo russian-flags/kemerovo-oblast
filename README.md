@@ -6,15 +6,15 @@ ESM-коллекция SVG-флагов городов Кемеровской о
 
 [Список городов Кемеровской области](https://ru.wikipedia.org/wiki/Города_Кемеровской_области) содержит 20 записей. В пакет включено флагов — 19. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Файлы находятся в `assets/<slug>/index.svg`; при сборке их копии попадают в `dist/flags/<slug>.svg`.
 
 ## Состав коллекции
 
-Данные о муниципальном образовании и ссылки на исходные изображения приведены для каждого флага. Не включены города Салаир.
+Не включены города Салаир.
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 Для следующих городов показаны флаги муниципальных образований — Гурьевск. Прежние варианты доступны в файлах `assets/<slug>/alternative.svg`. Они не входят в API пакета.
 
@@ -22,25 +22,25 @@ ESM-коллекция SVG-флагов городов Кемеровской о
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Анжеро-Судженск | <img src="./assets/anzhero-sudzhensk/index.svg" width="120" alt="Анжеро-Судженск"> | `anzhero-sudzhensk` |
-| Белово | <img src="./assets/belovo/index.svg" width="120" alt="Белово"> | `belovo` |
-| Берёзовский | <img src="./assets/beryozovsky/index.svg" width="120" alt="Берёзовский"> | `beryozovsky` |
-| Гурьевск | <img src="./assets/gurevsk/index.svg" width="120" alt="Гурьевск"> | `gurevsk` |
-| Калтан | <img src="./assets/kaltan/index.svg" width="120" alt="Калтан"> | `kaltan` |
-| Кемерово | <img src="./assets/kemerovo/index.svg" width="120" alt="Кемерово"> | `kemerovo` |
-| Киселёвск | <img src="./assets/kiselyovsk/index.svg" width="120" alt="Киселёвск"> | `kiselyovsk` |
-| Ленинск-Кузнецкий | <img src="./assets/leninsk-kuznetsky/index.svg" width="120" alt="Ленинск-Кузнецкий"> | `leninsk-kuznetsky` |
-| Мариинск | <img src="./assets/mariinsk/index.svg" width="120" alt="Мариинск"> | `mariinsk` |
-| Междуреченск | <img src="./assets/mezhdurechensk/index.svg" width="120" alt="Междуреченск"> | `mezhdurechensk` |
-| Мыски | <img src="./assets/myski/index.svg" width="120" alt="Мыски"> | `myski` |
-| Новокузнецк | <img src="./assets/novokuznetsk/index.svg" width="120" alt="Новокузнецк"> | `novokuznetsk` |
-| Осинники | <img src="./assets/osinniki/index.svg" width="120" alt="Осинники"> | `osinniki` |
-| Полысаево | <img src="./assets/polysaevo/index.svg" width="120" alt="Полысаево"> | `polysaevo` |
-| Прокопьевск | <img src="./assets/prokopevsk/index.svg" width="120" alt="Прокопьевск"> | `prokopevsk` |
-| Тайга | <img src="./assets/tayga/index.svg" width="120" alt="Тайга"> | `tayga` |
-| Таштагол | <img src="./assets/tashtagol/index.svg" width="120" alt="Таштагол"> | `tashtagol` |
-| Топки | <img src="./assets/topki/index.svg" width="120" alt="Топки"> | `topki` |
-| Юрга | <img src="./assets/yurga/index.svg" width="120" alt="Юрга"> | `yurga` |
+| [Анжеро-Судженск](<https://commons.wikimedia.org/wiki/File:Flag_of_Anzhero-Sudzhensk_(Kemerovo_oblast).png>) | <img src="./assets/anzhero-sudzhensk/index.svg" width="120" alt="Анжеро-Судженск"> | `anzhero-sudzhensk` |
+| [Белово](<https://commons.wikimedia.org/wiki/File:Flag_of_Belovo_(Kemerovo_oblast).png>) | <img src="./assets/belovo/index.svg" width="120" alt="Белово"> | `belovo` |
+| [Берёзовский](<https://commons.wikimedia.org/wiki/File:Flag_of_Beryozovsky_(Kemerovskaya_oblast).png>) | <img src="./assets/beryozovsky/index.svg" width="120" alt="Берёзовский"> | `beryozovsky` |
+| [Гурьевск](<https://commons.wikimedia.org/wiki/File:Flag_of_Gurievsk_rayon_(Kemerovo_oblast).png>) | <img src="./assets/gurevsk/index.svg" width="120" alt="Гурьевск"> | `gurevsk` |
+| [Калтан](<https://commons.wikimedia.org/wiki/File:Flag_of_Kaltan.svg>) | <img src="./assets/kaltan/index.svg" width="120" alt="Калтан"> | `kaltan` |
+| [Кемерово](<https://commons.wikimedia.org/wiki/File:Flag_of_Kemerovo.svg>) | <img src="./assets/kemerovo/index.svg" width="120" alt="Кемерово"> | `kemerovo` |
+| [Киселёвск](<https://commons.wikimedia.org/wiki/File:Flag_of_Kiselyovsk_(Kemerovo_oblast).png>) | <img src="./assets/kiselyovsk/index.svg" width="120" alt="Киселёвск"> | `kiselyovsk` |
+| [Ленинск-Кузнецкий](<https://commons.wikimedia.org/wiki/File:Flag_of_Leninsk-Kuznetsky_(Kemerovsaya_oblast).png>) | <img src="./assets/leninsk-kuznetsky/index.svg" width="120" alt="Ленинск-Кузнецкий"> | `leninsk-kuznetsky` |
+| [Мариинск](<https://commons.wikimedia.org/wiki/File:Flag_of_Mariinsk_rayon_(Kemerovo_oblast).png>) | <img src="./assets/mariinsk/index.svg" width="120" alt="Мариинск"> | `mariinsk` |
+| [Междуреченск](<https://commons.wikimedia.org/wiki/File:Flag_of_Mezhdurechensk_(Kemerovo_oblast).png>) | <img src="./assets/mezhdurechensk/index.svg" width="120" alt="Междуреченск"> | `mezhdurechensk` |
+| [Мыски](<https://commons.wikimedia.org/wiki/File:Flag_of_Myski_(Kemerovo_oblast).png>) | <img src="./assets/myski/index.svg" width="120" alt="Мыски"> | `myski` |
+| [Новокузнецк](<https://commons.wikimedia.org/wiki/File:Flag_of_Novokuznetsk.png>) | <img src="./assets/novokuznetsk/index.svg" width="120" alt="Новокузнецк"> | `novokuznetsk` |
+| [Осинники](<https://commons.wikimedia.org/wiki/File:Flag_of_Osinniki.svg>) | <img src="./assets/osinniki/index.svg" width="120" alt="Осинники"> | `osinniki` |
+| [Полысаево](<https://commons.wikimedia.org/wiki/File:Flag_of_Polysaevo_(Kemerovskaya_oblast).png>) | <img src="./assets/polysaevo/index.svg" width="120" alt="Полысаево"> | `polysaevo` |
+| [Прокопьевск](<https://commons.wikimedia.org/wiki/File:Flag_of_Prokopyevsk.png>) | <img src="./assets/prokopevsk/index.svg" width="120" alt="Прокопьевск"> | `prokopevsk` |
+| [Тайга](<https://commons.wikimedia.org/wiki/File:Flag_of_Tayga.png>) | <img src="./assets/tayga/index.svg" width="120" alt="Тайга"> | `tayga` |
+| [Таштагол](<https://commons.wikimedia.org/wiki/File:Flag_of_Tashtagolsky_District.png>) | <img src="./assets/tashtagol/index.svg" width="120" alt="Таштагол"> | `tashtagol` |
+| [Топки](<https://commons.wikimedia.org/wiki/File:Flag_of_Topkinsky_district.png>) | <img src="./assets/topki/index.svg" width="120" alt="Топки"> | `topki` |
+| [Юрга](<https://commons.wikimedia.org/wiki/File:Flag_of_Yurga_(Kemerovo_oblast).png>) | <img src="./assets/yurga/index.svg" width="120" alt="Юрга"> | `yurga` |
 
 ## Возможности
 
@@ -75,6 +75,7 @@ console.log(settlements[0]);
 //   "code": "ANZHERO_SUDZHENSK",
 //   "nameRu": "Анжеро-Судженск",
 //   "nameEn": "Anzhero-Sudzhensk",
+//   "flagAlt": "Флаг Анжеро-Судженского городского округа",
 //   "aliases": []
 // }
 
@@ -168,7 +169,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |

@@ -6,6 +6,7 @@ export const settlements = Object.freeze([
     "code": "ANZHERO_SUDZHENSK",
     "nameRu": "Анжеро-Судженск",
     "nameEn": "Anzhero-Sudzhensk",
+    "flagAlt": "Флаг Анжеро-Судженского городского округа",
     "aliases": []
   },
   {
@@ -13,6 +14,7 @@ export const settlements = Object.freeze([
     "code": "BELOVO",
     "nameRu": "Белово",
     "nameEn": "Belovo",
+    "flagAlt": "Флаг Беловского городского округа",
     "aliases": []
   },
   {
@@ -20,6 +22,7 @@ export const settlements = Object.freeze([
     "code": "BERYOZOVSKY",
     "nameRu": "Берёзовский",
     "nameEn": "Beryozovsky",
+    "flagAlt": "Флаг Берёзовского городского округа",
     "aliases": [
       "Berezovsky",
       "Березовский"
@@ -30,6 +33,7 @@ export const settlements = Object.freeze([
     "code": "GUREVSK",
     "nameRu": "Гурьевск",
     "nameEn": "Gurevsk",
+    "flagAlt": "Флаг Гурьевского муниципального округа",
     "aliases": []
   },
   {
@@ -37,6 +41,7 @@ export const settlements = Object.freeze([
     "code": "KALTAN",
     "nameRu": "Калтан",
     "nameEn": "Kaltan",
+    "flagAlt": "Флаг Калтанского городского округа",
     "aliases": []
   },
   {
@@ -44,6 +49,7 @@ export const settlements = Object.freeze([
     "code": "KEMEROVO",
     "nameRu": "Кемерово",
     "nameEn": "Kemerovo",
+    "flagAlt": "Флаг муниципального образования «Город Кемерово»",
     "aliases": []
   },
   {
@@ -51,6 +57,7 @@ export const settlements = Object.freeze([
     "code": "KISELYOVSK",
     "nameRu": "Киселёвск",
     "nameEn": "Kiselyovsk",
+    "flagAlt": "Флаг городского округа «Город Киселёвск»",
     "aliases": [
       "Kiselevsk",
       "Киселевск"
@@ -61,6 +68,7 @@ export const settlements = Object.freeze([
     "code": "LENINSK_KUZNETSKY",
     "nameRu": "Ленинск-Кузнецкий",
     "nameEn": "Leninsk-Kuznetsky",
+    "flagAlt": "Флаг Ленинск-Кузнецкого городского округа",
     "aliases": []
   },
   {
@@ -68,6 +76,7 @@ export const settlements = Object.freeze([
     "code": "MARIINSK",
     "nameRu": "Мариинск",
     "nameEn": "Mariinsk",
+    "flagAlt": "Флаг Мариинского муниципального района",
     "aliases": []
   },
   {
@@ -75,6 +84,7 @@ export const settlements = Object.freeze([
     "code": "MEZHDURECHENSK",
     "nameRu": "Междуреченск",
     "nameEn": "Mezhdurechensk",
+    "flagAlt": "Флаг Междуреченского городского округа",
     "aliases": []
   },
   {
@@ -82,6 +92,7 @@ export const settlements = Object.freeze([
     "code": "MYSKI",
     "nameRu": "Мыски",
     "nameEn": "Myski",
+    "flagAlt": "Флаг Мысковского городского округа",
     "aliases": []
   },
   {
@@ -89,6 +100,7 @@ export const settlements = Object.freeze([
     "code": "NOVOKUZNETSK",
     "nameRu": "Новокузнецк",
     "nameEn": "Novokuznetsk",
+    "flagAlt": "Флаг Новокузнецкого городского округа",
     "aliases": []
   },
   {
@@ -96,6 +108,7 @@ export const settlements = Object.freeze([
     "code": "OSINNIKI",
     "nameRu": "Осинники",
     "nameEn": "Osinniki",
+    "flagAlt": "Флаг Осинниковского городского округа",
     "aliases": []
   },
   {
@@ -103,6 +116,7 @@ export const settlements = Object.freeze([
     "code": "POLYSAEVO",
     "nameRu": "Полысаево",
     "nameEn": "Polysaevo",
+    "flagAlt": "Флаг муниципального образования «Город Полысаево»",
     "aliases": []
   },
   {
@@ -110,6 +124,7 @@ export const settlements = Object.freeze([
     "code": "PROKOPEVSK",
     "nameRu": "Прокопьевск",
     "nameEn": "Prokopevsk",
+    "flagAlt": "Флаг Прокопьевского городского округа",
     "aliases": []
   },
   {
@@ -117,6 +132,7 @@ export const settlements = Object.freeze([
     "code": "TAYGA",
     "nameRu": "Тайга",
     "nameEn": "Tayga",
+    "flagAlt": "Флаг Тайгинского городского округа",
     "aliases": []
   },
   {
@@ -124,6 +140,7 @@ export const settlements = Object.freeze([
     "code": "TASHTAGOL",
     "nameRu": "Таштагол",
     "nameEn": "Tashtagol",
+    "flagAlt": "Флаг Таштагольского муниципального района",
     "aliases": []
   },
   {
@@ -131,6 +148,7 @@ export const settlements = Object.freeze([
     "code": "TOPKI",
     "nameRu": "Топки",
     "nameEn": "Topki",
+    "flagAlt": "Флаг Топкинского муниципального округа",
     "aliases": []
   },
   {
@@ -138,6 +156,7 @@ export const settlements = Object.freeze([
     "code": "YURGA",
     "nameRu": "Юрга",
     "nameEn": "Yurga",
+    "flagAlt": "Флаг Юргинского городского округа",
     "aliases": []
   }
 ]) as readonly SettlementMeta[];

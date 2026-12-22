@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/tayga.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг Тайгинского городского округа", options);
+  return createFlagImage(src, "Флаг Тайгинского городского округа", options);
 }
 
 export default createImage;

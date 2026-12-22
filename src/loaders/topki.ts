@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/topki.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг Топкинского муниципального округа", options);
+  return createFlagImage(src, "Флаг Топкинского муниципального округа", options);
 }
 
 export default createImage;
