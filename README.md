@@ -35,7 +35,7 @@ ESM-коллекция SVG-флагов городов Кемеровской о
 | [Мыски](<https://commons.wikimedia.org/wiki/File:Flag_of_Myski_(Kemerovo_oblast).png>) | <img src="./assets/myski/index.svg" width="120" alt="Мыски"> | 4,01 Кбайт | `myski` |
 | [Новокузнецк](<https://commons.wikimedia.org/wiki/File:Flag_of_Novokuznetsk.png>) | <img src="./assets/novokuznetsk/index.svg" width="120" alt="Новокузнецк"> | 8,00 Кбайт | `novokuznetsk` |
 | [Осинники](<https://commons.wikimedia.org/wiki/File:Flag_of_Osinniki.svg>) | <img src="./assets/osinniki/index.svg" width="120" alt="Осинники"> | 891 байт | `osinniki` |
-| [Полысаево](<https://commons.wikimedia.org/wiki/File:Flag_of_Polysaevo_(Kemerovskaya_oblast).png>) | <img src="./assets/polysaevo/index.svg" width="120" alt="Полысаево"> | 3,00 Кбайт | `polysaevo` |
+| [Полысаево](<https://commons.wikimedia.org/wiki/File:Flag_of_Polysaevo_(Kemerovskaya_oblast).png>) | <img src="./assets/polysaevo/index.svg" width="120" alt="Полысаево"> | 3,20 Кбайт | `polysaevo` |
 | [Прокопьевск](<https://commons.wikimedia.org/wiki/File:Flag_of_Prokopyevsk.png>) | <img src="./assets/prokopevsk/index.svg" width="120" alt="Прокопьевск"> | 17,64 Кбайт | `prokopevsk` |
 | [Тайга](<https://commons.wikimedia.org/wiki/File:Flag_of_Tayga.png>) | <img src="./assets/tayga/index.svg" width="120" alt="Тайга"> | 1,10 Кбайт | `tayga` |
 | [Таштагол](<https://commons.wikimedia.org/wiki/File:Flag_of_Tashtagolsky_District.png>) | <img src="./assets/tashtagol/index.svg" width="120" alt="Таштагол"> | 1,02 Кбайт | `tashtagol` |

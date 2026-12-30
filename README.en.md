@@ -35,7 +35,7 @@ Municipal flags are shown for Gurevsk. Earlier designs are preserved in `assets/
 | [Myski](<https://commons.wikimedia.org/wiki/File:Flag_of_Myski_(Kemerovo_oblast).png>) | <img src="./assets/myski/index.svg" width="120" alt="Myski"> | 4.01 KB | `myski` |
 | [Novokuznetsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Novokuznetsk.png>) | <img src="./assets/novokuznetsk/index.svg" width="120" alt="Novokuznetsk"> | 8.00 KB | `novokuznetsk` |
 | [Osinniki](<https://commons.wikimedia.org/wiki/File:Flag_of_Osinniki.svg>) | <img src="./assets/osinniki/index.svg" width="120" alt="Osinniki"> | 891 bytes | `osinniki` |
-| [Polysaevo](<https://commons.wikimedia.org/wiki/File:Flag_of_Polysaevo_(Kemerovskaya_oblast).png>) | <img src="./assets/polysaevo/index.svg" width="120" alt="Polysaevo"> | 3.00 KB | `polysaevo` |
+| [Polysaevo](<https://commons.wikimedia.org/wiki/File:Flag_of_Polysaevo_(Kemerovskaya_oblast).png>) | <img src="./assets/polysaevo/index.svg" width="120" alt="Polysaevo"> | 3.20 KB | `polysaevo` |
 | [Prokopevsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Prokopyevsk.png>) | <img src="./assets/prokopevsk/index.svg" width="120" alt="Prokopevsk"> | 17.64 KB | `prokopevsk` |
 | [Tayga](<https://commons.wikimedia.org/wiki/File:Flag_of_Tayga.png>) | <img src="./assets/tayga/index.svg" width="120" alt="Tayga"> | 1.10 KB | `tayga` |
 | [Tashtagol](<https://commons.wikimedia.org/wiki/File:Flag_of_Tashtagolsky_District.png>) | <img src="./assets/tashtagol/index.svg" width="120" alt="Tashtagol"> | 1.02 KB | `tashtagol` |
