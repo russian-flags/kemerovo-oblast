@@ -22,25 +22,25 @@ Municipal flags are shown for Gurevsk. Earlier designs are preserved in `assets/
 
 | City | Flag | Size | slug |
 | --- | --- | ---: | --- |
-| [Anzhero-Sudzhensk](<https://commons.wikimedia.org/wiki/File:Flag_of_Anzhero-Sudzhensk_(Kemerovo_oblast).png>) | <img src="./assets/anzhero-sudzhensk/index.svg" width="120" alt="Anzhero-Sudzhensk"> | 3.15 KB | `anzhero-sudzhensk` |
-| [Belovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Belovo_(Kemerovo_oblast).png>) | <img src="./assets/belovo/index.svg" width="120" alt="Belovo"> | 2.25 KB | `belovo` |
-| [Beryozovsky](<https://commons.wikimedia.org/wiki/File:Flag_of_Beryozovsky_(Kemerovskaya_oblast).png>) | <img src="./assets/beryozovsky/index.svg" width="120" alt="Beryozovsky"> | 1.89 KB | `beryozovsky` |
-| [Gurevsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Gurievsk_rayon_(Kemerovo_oblast).png>) | <img src="./assets/gurevsk/index.svg" width="120" alt="Gurevsk"> | 777 bytes | `gurevsk` |
-| [Kaltan](<https://commons.wikimedia.org/wiki/File:Flag_of_Kaltan.svg>) | <img src="./assets/kaltan/index.svg" width="120" alt="Kaltan"> | 624 bytes | `kaltan` |
-| [Kemerovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kemerovo.svg>) | <img src="./assets/kemerovo/index.svg" width="120" alt="Kemerovo"> | 2.37 KB | `kemerovo` |
-| [Kiselyovsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Kiselyovsk_(Kemerovo_oblast).png>) | <img src="./assets/kiselyovsk/index.svg" width="120" alt="Kiselyovsk"> | 1.60 KB | `kiselyovsk` |
-| [Leninsk-Kuznetsky](<https://commons.wikimedia.org/wiki/File:Flag_of_Leninsk-Kuznetsky_(Kemerovsaya_oblast).png>) | <img src="./assets/leninsk-kuznetsky/index.svg" width="120" alt="Leninsk-Kuznetsky"> | 1.27 KB | `leninsk-kuznetsky` |
-| [Mariinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Mariinsk_rayon_(Kemerovo_oblast).png>) | <img src="./assets/mariinsk/index.svg" width="120" alt="Mariinsk"> | 761 bytes | `mariinsk` |
-| [Mezhdurechensk](<https://commons.wikimedia.org/wiki/File:Flag_of_Mezhdurechensk_(Kemerovo_oblast).png>) | <img src="./assets/mezhdurechensk/index.svg" width="120" alt="Mezhdurechensk"> | 508 bytes | `mezhdurechensk` |
-| [Myski](<https://commons.wikimedia.org/wiki/File:Flag_of_Myski_(Kemerovo_oblast).png>) | <img src="./assets/myski/index.svg" width="120" alt="Myski"> | 4.01 KB | `myski` |
-| [Novokuznetsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Novokuznetsk.png>) | <img src="./assets/novokuznetsk/index.svg" width="120" alt="Novokuznetsk"> | 8.00 KB | `novokuznetsk` |
-| [Osinniki](<https://commons.wikimedia.org/wiki/File:Flag_of_Osinniki.svg>) | <img src="./assets/osinniki/index.svg" width="120" alt="Osinniki"> | 891 bytes | `osinniki` |
-| [Polysaevo](<https://commons.wikimedia.org/wiki/File:Flag_of_Polysaevo_(Kemerovskaya_oblast).png>) | <img src="./assets/polysaevo/index.svg" width="120" alt="Polysaevo"> | 3.20 KB | `polysaevo` |
-| [Prokopevsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Prokopyevsk.png>) | <img src="./assets/prokopevsk/index.svg" width="120" alt="Prokopevsk"> | 17.64 KB | `prokopevsk` |
-| [Tayga](<https://commons.wikimedia.org/wiki/File:Flag_of_Tayga.png>) | <img src="./assets/tayga/index.svg" width="120" alt="Tayga"> | 1.10 KB | `tayga` |
-| [Tashtagol](<https://commons.wikimedia.org/wiki/File:Flag_of_Tashtagolsky_District.png>) | <img src="./assets/tashtagol/index.svg" width="120" alt="Tashtagol"> | 1.02 KB | `tashtagol` |
-| [Topki](<https://commons.wikimedia.org/wiki/File:Flag_of_Topkinsky_district.png>) | <img src="./assets/topki/index.svg" width="120" alt="Topki"> | 6.30 KB | `topki` |
-| [Yurga](<https://commons.wikimedia.org/wiki/File:Flag_of_Yurga_(Kemerovo_oblast).png>) | <img src="./assets/yurga/index.svg" width="120" alt="Yurga"> | 2.44 KB | `yurga` |
+| [Anzhero-Sudzhensk](<https://commons.wikimedia.org/wiki/File:Flag_of_Anzhero-Sudzhensk_(Kemerovo_oblast).png>) | <img src="./assets/anzhero-sudzhensk/index.svg" width="120" alt="Anzhero-Sudzhensk"> | 2.77 KB | `anzhero-sudzhensk` |
+| [Belovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Belovo_(Kemerovo_oblast).png>) | <img src="./assets/belovo/index.svg" width="120" alt="Belovo"> | 2.10 KB | `belovo` |
+| [Beryozovsky](<https://commons.wikimedia.org/wiki/File:Flag_of_Beryozovsky_(Kemerovskaya_oblast).png>) | <img src="./assets/beryozovsky/index.svg" width="120" alt="Beryozovsky"> | 1.62 KB | `beryozovsky` |
+| [Gurevsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Gurievsk_rayon_(Kemerovo_oblast).png>) | <img src="./assets/gurevsk/index.svg" width="120" alt="Gurevsk"> | 720 bytes | `gurevsk` |
+| [Kaltan](<https://commons.wikimedia.org/wiki/File:Flag_of_Kaltan.svg>) | <img src="./assets/kaltan/index.svg" width="120" alt="Kaltan"> | 615 bytes | `kaltan` |
+| [Kemerovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kemerovo.svg>) | <img src="./assets/kemerovo/index.svg" width="120" alt="Kemerovo"> | 1.35 KB | `kemerovo` |
+| [Kiselyovsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Kiselyovsk_(Kemerovo_oblast).png>) | <img src="./assets/kiselyovsk/index.svg" width="120" alt="Kiselyovsk"> | 1.49 KB | `kiselyovsk` |
+| [Leninsk-Kuznetsky](<https://commons.wikimedia.org/wiki/File:Flag_of_Leninsk-Kuznetsky_(Kemerovsaya_oblast).png>) | <img src="./assets/leninsk-kuznetsky/index.svg" width="120" alt="Leninsk-Kuznetsky"> | 1.25 KB | `leninsk-kuznetsky` |
+| [Mariinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Mariinsk_rayon_(Kemerovo_oblast).png>) | <img src="./assets/mariinsk/index.svg" width="120" alt="Mariinsk"> | 695 bytes | `mariinsk` |
+| [Mezhdurechensk](<https://commons.wikimedia.org/wiki/File:Flag_of_Mezhdurechensk_(Kemerovo_oblast).png>) | <img src="./assets/mezhdurechensk/index.svg" width="120" alt="Mezhdurechensk"> | 502 bytes | `mezhdurechensk` |
+| [Myski](<https://commons.wikimedia.org/wiki/File:Flag_of_Myski_(Kemerovo_oblast).png>) | <img src="./assets/myski/index.svg" width="120" alt="Myski"> | 3.50 KB | `myski` |
+| [Novokuznetsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Novokuznetsk.png>) | <img src="./assets/novokuznetsk/index.svg" width="120" alt="Novokuznetsk"> | 7.04 KB | `novokuznetsk` |
+| [Osinniki](<https://commons.wikimedia.org/wiki/File:Flag_of_Osinniki.svg>) | <img src="./assets/osinniki/index.svg" width="120" alt="Osinniki"> | 805 bytes | `osinniki` |
+| [Polysaevo](<https://commons.wikimedia.org/wiki/File:Flag_of_Polysaevo_(Kemerovskaya_oblast).png>) | <img src="./assets/polysaevo/index.svg" width="120" alt="Polysaevo"> | 3.00 KB | `polysaevo` |
+| [Prokopevsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Prokopyevsk.png>) | <img src="./assets/prokopevsk/index.svg" width="120" alt="Prokopevsk"> | 17.21 KB | `prokopevsk` |
+| [Tayga](<https://commons.wikimedia.org/wiki/File:Flag_of_Tayga.png>) | <img src="./assets/tayga/index.svg" width="120" alt="Tayga"> | 976 bytes | `tayga` |
+| [Tashtagol](<https://commons.wikimedia.org/wiki/File:Flag_of_Tashtagolsky_District.png>) | <img src="./assets/tashtagol/index.svg" width="120" alt="Tashtagol"> | 1.00 KB | `tashtagol` |
+| [Topki](<https://commons.wikimedia.org/wiki/File:Flag_of_Topkinsky_district.png>) | <img src="./assets/topki/index.svg" width="120" alt="Topki"> | 5.92 KB | `topki` |
+| [Yurga](<https://commons.wikimedia.org/wiki/File:Flag_of_Yurga_(Kemerovo_oblast).png>) | <img src="./assets/yurga/index.svg" width="120" alt="Yurga"> | 2.35 KB | `yurga` |
 
 ## Features
 

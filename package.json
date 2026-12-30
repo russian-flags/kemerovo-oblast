@@ -1,6 +1,6 @@
 {
   "name": "@russian-flags/kemerovo-oblast",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "City metadata and SVG flags for Kemerovo Oblast, Russia: ESM imports and lazy loaders for JavaScript and TypeScript.",
   "repository": {
     "type": "git",
